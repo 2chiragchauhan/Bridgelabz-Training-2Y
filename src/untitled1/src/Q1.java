@@ -1,0 +1,16 @@
+import java.util.*;
+
+public class Q1{//ReverseString
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter a string: ");
+        String str = sc.nextLine();
+
+        StringBuilder sb = new StringBuilder(str);
+
+        System.out.println("Reversed String: " + sb.reverse());
+
+        sc.close();
+    }
+}
